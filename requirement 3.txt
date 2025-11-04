@@ -1,0 +1,6 @@
+# 파일명: requirements.txt
+streamlit
+requests
+pandas
+yfinance
+setuptools
